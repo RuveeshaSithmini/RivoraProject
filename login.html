@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rivora - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    <header style="border-bottom: 5px solid rgb(147, 147, 147);">
+        <div class="logo">
+            <img src="images/1.logo.png">
+        </div>
+        <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="products.html">Shop</a></li>
+                <li><a href="cart.html">Cart</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <div class="center-wrapper">
+        <div class="login-container">
+            <!-- Left Section (Login Form) -->
+            <div class="login-form">
+                <h1>Welcome to Rivora</h1>
+                <p>Unlock exclusive deals and the latest trends—sign in to start your shopping journey with us!</p>
+                <form method="post" action="login.php">
+                    <label>Email address</label>
+                    <input type="email" name="email" placeholder="Enter your email" required>
+
+                    <label>Password</label>
+                    <input type="password" name="password" placeholder="Enter your password" required>
+
+                    <div class="options">
+                        <a href="#">Forgot password</a>
+                    </div>
+
+                    <button type="submit" class="login-btn">Sign in</button>
+
+                    <button class="google-btn">
+                        <img src="images/googleimage.JPG"> Sign in with Google
+                    </button>
+
+                    <p class="signup-text">Don't have an account? <a href="register.html">Sign up</a></p>
+
+                    <a href="admin_login.php" class="admin-btn">Admin Login</a>
+
+                </form>
+            </div>
+
+            <!-- Right Section (Illustration/Branding) -->
+            <div class="login-illustration">
+                <img src="images/61.jpg" alt="Illustration">
+            </div>
+        </div>
+    </div>
+
+    <footer id="footer">
+        <p>© 2025 Rivora. All rights reserved.| Designed with ❤️ for fashion lovers</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,283 @@
+/* General Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 10px;
+  padding: 0;
+  background-color: #f1d2aa;
+  color: #333;
+  display: flex;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 40px;
+  padding:30px 20px;
+  background-color: #fff;
+
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.6);
+}
+
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* logo left, links right */
+  padding: 15px 40px;
+}
+
+.logo img {
+  height: 50px;   /* adjust size */
+}
+
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+
+
+
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+
+/* Grid layout */
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 300px);
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  margin: 5%;
+}
+
+/* Individual tile box */
+.product {
+  background-color: #d2ac87;
+  border: 1px solid black;
+  border-radius: 12px;
+  text-align: center;
+  padding: 30px 20px;
+  color: white;
+  box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+}
+
+/* Images inside tiles */
+.product img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 15px;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Titles inside tiles */
+.product h3 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+/* Button styling */
+.product button {
+  background-color: white;
+  color: #eaaa6b;
+  border: 1px solid rgb(66, 62, 62);
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.5s ease;
+}
+
+
+.product button:hover {
+  background-color: #e2d3d3;
+}
+
+/* Main area */
+main {
+  text-align: center;
+  margin-top: 40px;
+}
+
+h2{
+  font-size: 24px;
+  color: #222;
+  margin-bottom: 10px;
+}
+main p {
+  font-size: 16px;
+  color: #555;
+}
+
+
+/*TABLE STYLES*/
+table {
+width: 90%;
+margin: 20px auto;
+border-collapse: collapse;
+background-color: white;
+border: 2px solid black;
+}
+
+th, td {
+padding: 12px 15px;
+border: 1px solid black;
+text-align: center;
+}
+
+th {
+background-color: #f2c59c;
+color: black;
+}
+
+tr:hover {
+background-color: #eaded3;
+}
+
+
+/*DROP DOW LIST IN MANAGE_ORDERS.PHP*/
+select {
+  appearance: none;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  background-color: #fff;
+  border: 1px solid #dfb184;
+  border-radius: 8px;
+  padding: 10px 12px;
+  font-size: 16px;
+  font-weight: 500;
+  color: #333;
+  cursor: pointer;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 20 20'%3E%3Cpath fill='%23999' d='M5.516 7.548l4.484 4.485 4.484-4.485 1.415 1.414-5.899 5.9-5.899-5.9z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px;
+}
+
+select:hover {
+  border-color: #d48b3e;
+}
+
+select:focus {
+  outline: none;
+  box-shadow: 0 0 5px rgba(234, 170, 107, 0.6);
+  border-color: #eaaa6b;
+}
+
+/*admin_login.php*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.login-container {
+    display: flex;
+    flex-wrap: wrap;
+    width: 70%; 
+    max-width: 900px;
+    background-color: white;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.login-container > div {
+    flex: 1;
+}
+
+form {
+    flex: 1;
+    padding: 30px;
+}
+
+h2 {
+    margin-top: 0;
+    font-size: 28px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 14px;
+    font-weight: bold;
+    display: block;
+    margin: 10px 0 5px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #b8865b;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.btn-primary {
+    width: 100%;
+    background-color: #d1a275;
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #b88254;
+}
+
+.login-illustration {
+    flex: 1;
+    background-color: #c4a484;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.login-illustration img {
+    width: 80%;
+    max-width: 300px; 
+}
+
+.error {
+    color: red;
+    margin-bottom: 10px;
+}
+
